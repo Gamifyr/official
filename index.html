@@ -1,330 +1,80 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Gamifyr - Mobile Games & Arcade Adventures</title>
-
-  <meta name="description" content="Discover fun, fast-paced mobile games by Gamifyr. Play Zig Rush and challenge your skills!">
-  <meta name="keywords" content="Gamifyr, mobile games, arcade games, Zig Rush, Android games">
-  <meta name="author" content="Gamifyr">
-
-  <meta property="og:title" content="Gamifyr - Play Beyond Limits">
-  <meta property="og:description" content="Discover exciting mobile games from Gamifyr.">
-  <meta property="og:type" content="website">
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      background: #090d18;
-      color: #fff;
-      line-height: 1.6;
-    }
-
-    header {
-      padding: 20px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: #10172a;
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      border-bottom: 1px solid #222c43;
-    }
-
-    .logo {
-      font-size: 27px;
-      font-weight: 900;
-      color: #00e5ff;
-      letter-spacing: 1px;
-    }
-
-    nav a {
-      color: #fff;
-      text-decoration: none;
-      margin-left: 25px;
-      font-size: 14px;
-    }
-
-    nav a:hover {
-      color: #00e5ff;
-    }
-
-    .hero {
-      min-height: 480px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 80px 20px;
-      background:
-        radial-gradient(ellipse at center, #18375a 0%, #090d18 70%);
-    }
-
-    .hero h1 {
-      font-size: clamp(42px, 8vw, 76px);
-      font-weight: 900;
-      margin-bottom: 15px;
-    }
-
-    .hero h1 span {
-      color: #00e5ff;
-    }
-
-    .hero p {
-      color: #b9c4d8;
-      font-size: 18px;
-      max-width: 600px;
-      margin-bottom: 30px;
-    }
-
-    .btn {
-      display: inline-block;
-      background: #00d9ff;
-      color: #07111d;
-      padding: 13px 28px;
-      border-radius: 30px;
-      font-weight: bold;
-      text-decoration: none;
-      transition: 0.3s;
-    }
-
-    .btn:hover {
-      background: #fff;
-      transform: translateY(-3px);
-    }
-
-    section {
-      padding: 75px 8%;
-    }
-
-    .section-title {
-      text-align: center;
-      font-size: 36px;
-      margin-bottom: 15px;
-    }
-
-    .section-subtitle {
-      text-align: center;
-      color: #9caac0;
-      margin-bottom: 45px;
-    }
-
-    .games {
-      display: grid;
-      grid-template-columns:
-        repeat(auto-fit, minmax(260px, 350px));
-      justify-content: center;
-      gap: 30px;
-    }
-
-    .game-card {
-      background: #151e32;
-      border: 1px solid #27344e;
-      border-radius: 20px;
-      overflow: hidden;
-      transition: 0.3s;
-    }
-
-    .game-card:hover {
-      transform: translateY(-8px);
-      border-color: #00d9ff;
-    }
-
-    .game-image {
-      height: 210px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background: linear-gradient(135deg, #123f66, #39256d);
-      font-size: 85px;
-    }
-
-    .game-info {
-      padding: 25px;
-    }
-
-    .game-info h3 {
-      font-size: 25px;
-      margin-bottom: 10px;
-    }
-
-    .game-info p {
-      color: #aab7cc;
-      margin-bottom: 22px;
-      font-size: 14px;
-    }
-
-    .about {
-      background: #10172a;
-      text-align: center;
-    }
-
-    .about p {
-      max-width: 750px;
-      margin: auto;
-      color: #b9c4d8;
-    }
-
-    .contact {
-      text-align: center;
-    }
-
-    .contact p {
-      color: #b9c4d8;
-      margin-bottom: 20px;
-    }
-
-    footer {
-      text-align: center;
-      padding: 25px;
-      background: #070b14;
-      color: #8290a8;
-      font-size: 13px;
-      border-top: 1px solid #202b40;
-    }
-
-    @media (max-width: 600px) {
-      header {
-        flex-direction: column;
-        gap: 12px;
-      }
-
-      nav a {
-        margin: 0 9px;
-      }
-
-      section {
-        padding: 55px 6%;
-      }
-
-      .hero {
-        min-height: 400px;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100e19">
+<meta name="description" content="Discover Android games from Gamifyr and get freelance help building, launching, and maintaining mobile apps and websites.">
+<title>Gamifyr — Mobile Games</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-  <!-- HEADER -->
-  <header>
-    <div class="logo">🎮 GAMIFYR</div>
-
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#games">Games</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <!-- HERO -->
-  <section class="hero" id="home">
-    <h1>PLAY <span>BEYOND</span><br>LIMITS</h1>
-
-    <p>
-      Welcome to Gamifyr! Discover fun, exciting
-      and fast-paced mobile games designed to
-      challenge your skills.
-    </p>
-
-    <a href="#games" class="btn">EXPLORE GAMES</a>
-  </section>
-
-  <!-- GAMES -->
-  <section id="games">
-    <h2 class="section-title">OUR GAMES</h2>
-
-    <p class="section-subtitle">
-      Discover your next favorite mobile game.
-    </p>
-
-    <div class="games">
-
-      <!-- ZIG RUSH -->
-      <div class="game-card">
-
-        <div class="game-image">
-          ⚡
-        </div>
-
-        <div class="game-info">
-
-          <h3>Zig Rush</h3>
-
-          <p>
-            Jump, dodge and climb! Test your reflexes
-            in this exciting 2D arcade adventure.
-            Avoid dangerous obstacles and beat
-            your high score!
-          </p>
-
-          <a
-            href="https://play.google.com/store/apps/details?id=com.gamifyr.zigrush"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn">
-            ▶ PLAY ON GOOGLE PLAY
-          </a>
-
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="about" id="about">
-
-    <h2 class="section-title">ABOUT GAMIFYR</h2>
-
-    <p>
-      Gamifyr creates fun, fast-paced mobile games
-      designed for casual and competitive players
-      worldwide. Our goal is to deliver entertaining
-      gaming experiences with simple controls,
-      engaging challenges and exciting gameplay.
-      Play anywhere, anytime!
-    </p>
-
-  </section>
-
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-
-    <h2 class="section-title">GET IN TOUCH</h2>
-
-    <p>
-      Have feedback, suggestions or business inquiries?
-      We'd love to hear from you!
-    </p>
-
-    <a href="mailto:help@krsnafolio.com" class="btn">
-      CONTACT US
-    </a>
-
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <p>© 2026 Gamifyr. All Rights Reserved.</p>
-    <p>Made with ❤️ for gamers worldwide.</p>
-  </footer>
-
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap nav">
+<a class="brand" href="./"><img src="mark.svg" alt="" width="32" height="32">Gamifyr</a>
+<nav aria-label="Main navigation"><a href="#games">Games</a><a href="#studio">Studio</a><a href="#services">Services</a></nav>
+<a class="store" href="https://play.google.com/store/apps/dev?id=7361969536363794486">Google Play ↗</a>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap hero-inner">
+<div class="intro"><p class="label"><span></span> MOBILE GAME STUDIO</p>
+<h1>Chase the<br><em>high score.</em></h1>
+<p class="lede">Fast-paced Android games for quick breaks and one-more-try moments.</p>
+<a class="button primary" href="#games">Explore our games <span aria-hidden="true">↓</span></a>
+</div>
+<div class="poster" aria-hidden="true">
+<span class="poster-top">GAMIFYR <b>✦</b> ARCADE</span>
+<svg viewBox="0 0 520 360" fill="none">
+<defs><linearGradient id="energy" x1="75" y1="250" x2="437" y2="105" gradientUnits="userSpaceOnUse"><stop stop-color="#a059ff"/><stop offset="1" stop-color="#f6fe87"/></linearGradient></defs>
+<path d="M49 254 172 131 240 199 361 78 421 138 476 83" stroke="#b298ef" stroke-opacity=".2" stroke-width="68"/>
+<path d="M49 254 172 131 240 199 361 78 421 138 476 83" stroke="url(#energy)" stroke-width="24" stroke-linejoin="bevel"/>
+<path d="m430 83 46 0 0 46" stroke="#f6fe87" stroke-width="24"/>
+<circle cx="172" cy="131" r="6" fill="white"/><circle cx="240" cy="199" r="6" fill="white"/>
+</svg>
+<span class="poster-bottom">01 / ZIG RUSH <b>↗</b></span>
+</div>
+</div>
+</section>
+<section class="wrap collection" id="games" aria-labelledby="games-title">
+<p class="label"><span></span> THE CATALOG</p>
+<h2 id="games-title">Our games</h2>
+<article class="game">
+<a class="cover" href="https://play.google.com/store/apps/details?id=com.gamifyr.zigrush" aria-label="See Zig Rush on Google Play">
+<img src="https://play-lh.googleusercontent.com/hUsnbHcQHC_dr0UPhLw_ys6tq0wI-Mf9JQyHB9SY987ZFWllvrltGIgTUAfTc0nhPEfBehT-oZsRcerxhEB8Rw=w1052-h592-rw" alt="Official Zig Rush screenshot" width="1052" height="592" loading="lazy">
+</a>
+<div class="game-copy">
+<p class="label">CASUAL <b>·</b> ANDROID</p>
+<h3>Zig Rush</h3>
+<p>Time your jumps, dodge obstacles, and see how long you can survive.</p>
+<a class="button secondary" href="https://play.google.com/store/apps/details?id=com.gamifyr.zigrush" aria-label="Get Zig Rush on Google Play">Get it on Google Play <span aria-hidden="true">↗</span></a>
+</div>
+</article>
+</section>
+<section class="wrap studio" id="studio" aria-labelledby="studio-title">
+<div><p class="label"><span></span> ABOUT THE STUDIO</p><h2 id="studio-title">Made by Gamifyr.</h2></div>
+<p>Gamifyr makes fast-paced mobile games for casual and competitive players. Find our latest releases on <a href="https://play.google.com/store/apps/dev?id=7361969536363794486">Google Play ↗</a>.</p>
+</section>
+<section class="wrap services" id="services" aria-labelledby="services-title">
+<div class="services-panel">
+<div>
+<p class="label"><span></span> FREELANCE SERVICES</p>
+<h2 id="services-title">Need an app or website?</h2>
+<p>I build mobile apps and websites for clients, from the first build through production launch and ongoing maintenance.</p>
+</div>
+<ul class="services-list">
+<li><strong>Development</strong><span>Plan, build, and test your app or website.</span></li>
+<li><strong>Launch</strong><span>Deploy your website or prepare your app for store submission.</span></li>
+<li><strong>Maintenance</strong><span>Keep your project running with updates and bug fixes.</span></li>
+</ul>
+<div class="services-contact">
+<p>Tell me what you’re building and when you’d like to launch.</p>
+<a class="button primary" href="https://www.facebook.com/krsnanRaj">Contact me on Facebook <span aria-hidden="true">↗</span></a>
+</div>
+</div>
+</section>
+</main>
+<footer class="wrap foot"><a class="brand" href="./"><img src="mark.svg" alt="" width="26" height="26">Gamifyr</a><small>Android game studio</small></footer>
 </body>
 </html>
