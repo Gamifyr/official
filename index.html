@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gamifyr - Mobile Games & Arcade Adventures</title>
+
+  <meta name="description" content="Discover fun, fast-paced mobile games by Gamifyr. Play Zig Rush and challenge your skills!">
+  <meta name="keywords" content="Gamifyr, mobile games, arcade games, Zig Rush, Android games">
+  <meta name="author" content="Gamifyr">
+
+  <meta property="og:title" content="Gamifyr - Play Beyond Limits">
+  <meta property="og:description" content="Discover exciting mobile games from Gamifyr.">
+  <meta property="og:type" content="website">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #090d18;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #10172a;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid #222c43;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: 900;
+      color: #00e5ff;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #00e5ff;
+    }
+
+    .hero {
+      min-height: 480px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 80px 20px;
+      background:
+        radial-gradient(ellipse at center, #18375a 0%, #090d18 70%);
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 8vw, 76px);
+      font-weight: 900;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 span {
+      color: #00e5ff;
+    }
+
+    .hero p {
+      color: #b9c4d8;
+      font-size: 18px;
+      max-width: 600px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #00d9ff;
+      color: #07111d;
+      padding: 13px 28px;
+      border-radius: 30px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #fff;
+      transform: translateY(-3px);
+    }
+
+    section {
+      padding: 75px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: #9caac0;
+      margin-bottom: 45px;
+    }
+
+    .games {
+      display: grid;
+      grid-template-columns:
+        repeat(auto-fit, minmax(260px, 350px));
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .game-card {
+      background: #151e32;
+      border: 1px solid #27344e;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: 0.3s;
+    }
+
+    .game-card:hover {
+      transform: translateY(-8px);
+      border-color: #00d9ff;
+    }
+
+    .game-image {
+      height: 210px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #123f66, #39256d);
+      font-size: 85px;
+    }
+
+    .game-info {
+      padding: 25px;
+    }
+
+    .game-info h3 {
+      font-size: 25px;
+      margin-bottom: 10px;
+    }
+
+    .game-info p {
+      color: #aab7cc;
+      margin-bottom: 22px;
+      font-size: 14px;
+    }
+
+    .about {
+      background: #10172a;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 750px;
+      margin: auto;
+      color: #b9c4d8;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      color: #b9c4d8;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #070b14;
+      color: #8290a8;
+      font-size: 13px;
+      border-top: 1px solid #202b40;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0 9px;
+      }
+
+      section {
+        padding: 55px 6%;
+      }
+
+      .hero {
+        min-height: 400px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">🎮 GAMIFYR</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#games">Games</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <h1>PLAY <span>BEYOND</span><br>LIMITS</h1>
+
+    <p>
+      Welcome to Gamifyr! Discover fun, exciting
+      and fast-paced mobile games designed to
+      challenge your skills.
+    </p>
+
+    <a href="#games" class="btn">EXPLORE GAMES</a>
+  </section>
+
+  <!-- GAMES -->
+  <section id="games">
+    <h2 class="section-title">OUR GAMES</h2>
+
+    <p class="section-subtitle">
+      Discover your next favorite mobile game.
+    </p>
+
+    <div class="games">
+
+      <!-- ZIG RUSH -->
+      <div class="game-card">
+
+        <div class="game-image">
+          ⚡
+        </div>
+
+        <div class="game-info">
+
+          <h3>Zig Rush</h3>
+
+          <p>
+            Jump, dodge and climb! Test your reflexes
+            in this exciting 2D arcade adventure.
+            Avoid dangerous obstacles and beat
+            your high score!
+          </p>
+
+          <a
+            href="https://play.google.com/store/apps/details?id=com.gamifyr.zigrush"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn">
+            ▶ PLAY ON GOOGLE PLAY
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+
+    <h2 class="section-title">ABOUT GAMIFYR</h2>
+
+    <p>
+      Gamifyr creates fun, fast-paced mobile games
+      designed for casual and competitive players
+      worldwide. Our goal is to deliver entertaining
+      gaming experiences with simple controls,
+      engaging challenges and exciting gameplay.
+      Play anywhere, anytime!
+    </p>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+
+    <h2 class="section-title">GET IN TOUCH</h2>
+
+    <p>
+      Have feedback, suggestions or business inquiries?
+      We'd love to hear from you!
+    </p>
+
+    <a href="mailto:help@krsnafolio.com" class="btn">
+      CONTACT US
+    </a>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Gamifyr. All Rights Reserved.</p>
+    <p>Made with ❤️ for gamers worldwide.</p>
+  </footer>
+
+</body>
+</html>
